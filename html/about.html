@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عن المتجر | متجر الإلكترونيات</title>
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.rtl.min.css">
+</head>
+<body>
+    <header class="bg-dark text-white p-4 mb-3">
+        <div class="container d-flex flex-column flex-md-row align-items-center justify-content-between">
+            <div class="d-flex align-items-center gap-3">
+                <h1 class="mb-0">عن متجر الإلكترونيات</h1>
+            </div>
+            <nav>
+                <ul class="nav">
+                    <li class="nav-item"><a class="nav-link text-white" href="index.html">الرئيسية</a></li>
+                    <li class="nav-item"><a class="nav-link text-white active" href="about.html">عن المتجر</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="products.html">المنتجات</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="offers.html">العروض</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="contact.html">تواصل معنا</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main class="container">
+        <!-- أزرار فتح النوافذ المنبثقة -->
+        <div class="mb-4 d-flex gap-3">
+            <button id="openModal1" class="btn btn-success"><i class="fa fa-info-circle me-1"></i> معلومات عن المتجر </button>
+            <button id="openModal2" class="btn btn-primary"><i class="fa fa-truck me-1"></i> سياسة الشحن </button>
+        </div>
+        <!-- نافذة منبثقة موحدة -->
+        <div class="modal fade" id="mainModal" tabindex="-1">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title">معلومات</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body" id="modalBody">
+                        <!-- سيتم تحميل المحتوى هنا عبر Ajax -->
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- مثال على تحريك عنصر باستخدام jQuery -->
+        <div class="my-4">
+            <button id="animateBtn" class="btn btn-warning mb-2">معلومات عن صاحب المتجر</button>
+            <div id="animateBox" class="bg-info text-white rounded p-3" style="width:300px;display:none;">
+                <ul>
+                    <li>صفوان عبدالله الشليف </li>
+                    <li>لدية طموح ولاكن الجامعة تمنعني منتحقيقها</li>
+                    <li>مجتهد ولاكن ضغوط الجامعة قد تجعلة مجنون</li>
+                </ul>
+            </div>
+        </div>
+        <section class="mb-5">
+            <h2 class="text-success">تعريف بالمتجر</h2>
+            <p>متجرنا الإلكتروني متخصص في بيع المنتجات الأساسية مثل الإلكترونيات، الأدوات…<br>
+            نسعى لتوفير منتجات عالية الجودة بأسعار تنافسية.</p>
+        </section>
+        <section class="mb-5">
+            <h2 class="text-primary">الرسالة والرؤية</h2>
+            <ul class="list-unstyled">
+                <li><strong>الرسالة:</strong> رسالتنا هي تسهيل تجربة التسوق الإلكتروني لعملائنا.</li>
+                <li><strong>الرؤية:</strong> رؤيتنا أن نكون الخيار الأول للتسوق عبر الإنترنت في المنطقة.</li>
+            </ul>
+        </section>
+        <section class="mb-5">
+            <h2 class="text-info">الخدمات</h2>
+            <ul class="list-group mb-3">
+                <li class="list-group-item"><i class="fa-solid fa-truck-fast text-success"></i> خدمة توصيل سريعة وموثوقة</li>
+                <li class="list-group-item"><i class="fa-solid fa-credit-card text-primary"></i> طرق دفع آمنة ومتعددة</li>
+                <li class="list-group-item"><i class="fa-solid fa-headset text-warning"></i> دعم فني وخدمة عملاء على مدار الساعة</li>
+            </ul>
+        </section>
+        <section class="mb-5">
+            <h2 class="text-warning">المميزات</h2>
+            <ul class="list-group">
+                <li class="list-group-item"><i class="fa-solid fa-tags text-danger"></i> عروض وخصومات حصرية</li>
+                <li class="list-group-item"><i class="fa-solid fa-certificate text-success"></i> منتجات أصلية ومضمونة</li>
+                <li class="list-group-item"><i class="fa-solid fa-cart-shopping text-info"></i> تجربة تسوق سهلة ومريحة</li>
+            </ul>
+        </section>
+    </main>
+    <footer class="bg-dark text-white text-center p-3 mt-5">
+        <div class="container">
+            <span>جميع الحقوق محفوظة &copy; 2025 متجر الإلكترونيات</span>
+        </div>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/main.js"></script>
+    <script src="../js/about-modals.js"></script>
+</body>
+</html>
